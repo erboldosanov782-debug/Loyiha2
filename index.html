@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taqdimot</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body>
+
+  <header>
+    <div class=" flex max-w-[1280px] mx-auto py-[20px] gap-[30px] justify-between" data-aos="fade-up"
+     data-aos-duration="3000">
+      <a href="">
+        <img src="./images/logo (2).png" alt="">
+      </a>
+      <ul class="flex items-center gap-[30px] justify-between">
+        <li>
+          <input type="search" placeholder="Введите номер запчасти или VIN"
+            class="rounded-[10px] w-[300px] max-[530px]:w-[200px] max-[410px]:w-[100px] max-[410px]:hidden">
+        </li>
+
+        <li class="flex items-center whitespace-nowrap max-[660px]:hidden">
+
+          <img src="./images/Group.svg" alt="" class=""> Cанкт-Петербург
+
+        </li>
+
+        <li class="">
+          <a href="" class="whitespace-nowrap flex items-center max-[930px]:hidden"><img src="./images/Phone, Call.svg"
+              alt=""> +7 (347) 229-46-45</a>
+        </li>
+
+
+        <!-- Modal toggle -->
+        <button data-modal-target="authentication-modal" data-modal-toggle="authentication-modal"
+          class="text-black bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none text"
+          type="button">
+          <li class="whitespace-nowrap max-[1053px]:hidden flex items-center text-[black]">
+            <img src="../images/User,Profile.svg" alt="">Вход /
+            Регистрация
+          </li>
+        </button>
+
+        <!-- Main modal -->
+        <div  id="authentication-modal" tabindex="-1" aria-hidden="true"
+          class=" hidden overflow-y-auto overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full">
+          <div class="relative p-4 w-full max-w-md max-h-full">
+            <!-- Modal content -->
+            <div
+              class="relative bg-neutral-primary-soft bg-white text-black border border-default rounded-base shadow-sm p-4 md:p-6">
+              <!-- Modal header -->
+              <div class="flex items-center justify-between border-b border-default pb-4 md:pb-5">
+                <h3 class="text-lg font-medium text-heading">
+                  Sign in to our platform
+                </h3>
+                <button type="button"
+                  class="text-body bg-transparent hover:bg-neutral-tertiary hover:text-heading rounded-base text-sm w-9 h-9 ms-auto inline-flex justify-center items-center"
+                  data-modal-hide="authentication-modal">
+                  <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M6 18 17.94 6M18 18 6.06 6" />
+                  </svg>
+                  <span class="sr-only">Close modal</span>
+                </button>
+              </div>
+              <!-- Modal body -->
+              <form action="#" class="pt-4 md:pt-6">
+                <div class="mb-4">
+                  <label for="email" class="block mb-2.5 text-sm font-medium text-heading">Your email</label>
+                  <input type="email" id="email"
+                    class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-3 py-2.5 shadow-xs placeholder:text-body"
+                    placeholder="example@company.com" required />
+                </div>
+                <div>
+                  <label for="password" class="block mb-2.5 text-sm font-medium text-heading">Your password</label>
+                  <input type="password" id="password"
+                    class="bg-gray bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-3 py-2.5 shadow-xs placeholder:text-body"
+                    placeholder="•••••••••" required />
+                </div>
+                <div class="flex items-start my-6">
+                  <div class="flex items-center">
+                    <input id="checkbox-remember" type="checkbox" value=""
+                      class="w-4 text-black h-4 border border-default-medium rounded-xs bg-neutral-secondary-medium focus:ring-2 focus:ring-brand-soft">
+                    <label for="checkbox-remember" class="ms-2 text-sm font-medium text-heading">Remember me</label>
+                  </div>
+                  <a href="#" class="ms-auto text-sm font-medium text-fg-brand hover:underline">Lost Password?</a>
+                </div>
+                <button type="submit"
+                  class="text-white bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none w-full mb-3">Login
+                  to your account</button>
+                <div class="text-sm font-medium text-body">Not registered? <a href="#"
+                    class="text-fg-brand hover:underline">Create account</a></div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+
+
+
+        <li class="max-[400px]:block hidden">
+          <a href="">
+            <img src="./images/Group.svg" class="w-[60px]" alt="">
+          </a>
+        </li>
+
+        <li class="max-[400px]:block hidden">
+          <a href="">
+            <img src="./images/Phone, Call.svg" class="w-[60px]" alt="">
+          </a>
+        </li>
+
+        <li class="max-[400px]:block hidden">
+          <a href="">
+            <img src="./images/User,Profile.svg" class="w-[60px]" alt="">
+          </a>
+        </li>
+
+      </ul>
+
+
+
+    </div>
+
+    <div class="max-w-[1280px] mx-auto py-[20px] gap-[35px] items-center" data-aos="fade-up"
+     data-aos-duration="3000">
+      <ul class="flex items-center  gap-[30px]">
+
+
+
+
+        <div class="text-center" data-aos="fade-up"
+     data-aos-duration="3000">
+          <button
+            class="inline-flex items-center justify-center text-white bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none rounded-[10px] bg-[#6B59CC] text-[white] cursor-pointer py-[10px] p-[10px]  max-[358px] flex items-center "
+            type="button" data-drawer-target="drawer-navigation" data-drawer-show="drawer-navigation"
+            aria-controls="drawer-navigation">
+            <img src="./images/catalog.png " class="max-[358px]" alt=""><span class="max-[500px]:hidden">
+              Все
+              категории</span>
+          </button>
+        </div>
+
+        <div>
+          <input type="search" placeholder="Введите номер запчасти или VIN"
+            class="tounded-[20px] max-[410px]:block hidden">
+        </div>
+
+
+        <li class="max-[1000px]:hidden">
+          <a href="./cart.html/zapchast.html">
+            Запчасти для ТО
+          </a>
+        </li>
+
+        <li class="max-[4000px]:hidden">
+          <a href="">Автомасла</a>
+        </li>
+
+        <li class="max-[930px]:hidden">
+          <a href="./cart.html/orginal.html">Оригинальные запчасти</a>
+        </li>
+
+        <li class="max-[930px]:hidden">
+          <a href="./cart.html/neor.html">Неоригинальные запчасти</a>
+        </li>
+
+        <li class="max-[405px]:hidden">
+          <a href="./cart.html/lampochki.html">Лампочки</a>
+        </li>
+
+        <li class="max-[450px]:hidden">
+          <a href="./cart.html/akumlaytor.html">Аккумуляторы</a>
+        </li>
+
+        <button class="bg-[#F4F5F6] p-[10px] rounded-[10px] flex  items-center max-[1053px]:hidden">Корзина<img Корзина
+            <img src="./images/5.png" alt=""></button>
+      </ul>
+
+    </div>
+
+
+  </header>
+
+  
+        <!-- drawer component -->
+        <div data-aos="fade-up"
+     data-aos-duration="3000" id="drawer-navigation"
+          class="fixed bg-white top-0 left-0 z-40 h-screen p-4 overflow-y-auto transition-transform -translate-x-full bg-neutral-primary-soft w-80 border-e border-default"
+          tabindex="-1" aria-labelledby="drawer-navigation-label">
+          <div class="border-b border-default pb-4 flex items-center">
+            <a href="../index.html" class="flex items-center space-x-2 rtl:space-x-reverse">
+              <img src="./images/logo (2).png" class="h-6 w-full" alt="Flowbite Logo" />
+              <span
+                class="self-center text-lg font-semibold whitespace-nowrap text-heading text-[purple]"></span>
+            </a>
+            <button type="button" data-drawer-hide="drawer-navigation" aria-controls="drawer-navigation"
+              class="text-body bg-transparent hover:text-heading hover:bg-neutral-tertiary rounded-base w-9 h-9 absolute top-2.5 end-2.5 flex items-center justify-center">
+              <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                fill="none" viewBox="0 0 24 24">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M6 18 17.94 6M18 18 6.06 6" />
+              </svg>
+              <span class="sr-only">Close menu</span>
+            </button>
+          </div>
+          <div class="py-5 overflow-y-auto">
+            <ul class="space-y-2 font-medium">
+              <li>
+                <a href="./cart.html/zapchast.html"
+                  class="flex items-center px-2 py-1.5 text-body rounded-base hover:bg-neutral-tertiary hover:text-fg-brand group">
+                  <svg class="w-5 h-5 transition duration-75 group-hover:text-fg-brand" aria-hidden="true"
+                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M10 6.025A7.5 7.5 0 1 0 17.975 14H10V6.025Z" />
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M13.5 3c-.169 0-.334.014-.5.025V11h7.975c.011-.166.025-.331.025-.5A7.5 7.5 0 0 0 13.5 3Z" />
+                  </svg>
+                  <span class="ms-3 ">Запчасти для ТО</span>
+                </a>
+              </li>
+              <li>
+                <button type="button"
+                  class="flex items-center w-full justify-between px-2 py-1.5 text-body rounded-base hover:bg-neutral-tertiary hover:text-fg-brand group"
+                  aria-controls="dropdown-example" data-collapse-toggle="dropdown-example">
+                  <svg class="shrink-0 w-5 h-5 transition duration-75 group-hover:text-fg-brand" aria-hidden="true"
+                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M5 4h1.5L9 16m0 0h8m-8 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm8 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm-8.5-3h9.25L19 7H7.312" />
+                  </svg>
+                  <span class="flex-1 ms-3 text-left rtl:text-right whitespace-nowrap">Корзина</span>
+                  <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="m19 9-7 7-7-7" />
+                  </svg>
+                </button>
+                <ul id="dropdown-example" class="hidden py-2 space-y-2">
+                  <li>
+                    <a href="./cart.html/orginal.html"
+                      class="pl-10 flex items-center px-2 py-1.5 text-body rounded-base hover:bg-neutral-tertiary hover:text-fg-brand group">Оригинальные
+                      запчасти</a>
+                  </li>
+                  <li>
+                    <a href="./cart.html/neor.html"
+                      class="pl-10 flex items-center px-2 py-1.5 text-body rounded-base hover:bg-neutral-tertiary hover:text-fg-brand group">Неоригинальные запчасти</a>
+                  </li>
+                  <li>
+                    <a href=""
+                      class="pl-10 flex items-center px-2 py-1.5 text-body rounded-base hover:bg-neutral-tertiary hover:text-fg-brand group"></a>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <a href="./cart.html/akumlaytor.html"
+                  class="flex items-center px-2 py-1.5 text-body rounded-base hover:bg-neutral-tertiary hover:text-fg-brand group">
+                  <svg class="shrink-0 w-5 h-5 transition duration-75 group-hover:text-fg-brand" aria-hidden="true"
+                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M15 5v14M9 5v14M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z" />
+                  </svg>
+                  <span class="flex-1 ms-3 whitespace-nowrap">Аккумуляторы
+</span>
+                  <span
+                    class="bg-neutral-secondary-medium border border-default-medium text-heading text-xs font-medium px-1.5 py-0.5 rounded-sm">Pro</span>
+                </a>
+              </li>
+             
+              <li>
+                <a href="./cart.html/orginal.html"
+                  class="flex items-center px-2 py-1.5 text-body rounded-base hover:bg-neutral-tertiary hover:text-fg-brand group">
+                  <svg class="shrink-0 w-5 h-5 transition duration-75 group-hover:text-fg-brand" aria-hidden="true"
+                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-width="2"
+                      d="M16 19h4a1 1 0 0 0 1-1v-1a3 3 0 0 0-3-3h-2m-2.236-4a3 3 0 1 0 0-4M3 18v-1a3 3 0 0 1 3-3h4a3 3 0 0 1 3 3v1a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1Zm8-10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                  </svg>
+                 оригинальных запчасти
+                </a>
+              </li>
+              <li>
+                <a href="./cart.html/lampochki.html"
+                  class="flex items-center px-2 py-1.5 text-body rounded-base hover:bg-neutral-tertiary hover:text-fg-brand group">Лампочки
+                  <svg class="shrink-0 w-5 h-5 transition duration-75 group-hover:text-fg-brand" aria-hidden="true"
+                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M9 10V6a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v4m3-2 .917 11.923A1 1 0 0 1 17.92 21H6.08a1 1 0 0 1-.997-1.077L6 8h12Z" />
+                  </svg>
+            
+                </a>
+              </li>
+              <li>
+                <a href="../index.html"
+                  class="flex items-center px-2 py-1.5 text-body rounded-base hover:bg-neutral-tertiary hover:text-fg-brand group">
+                  <svg class="shrink-0 w-5 h-5 transition duration-75 group-hover:text-fg-brand" aria-hidden="true"
+                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M16 12H4m12 0-4 4m4-4-4-4m3-4h2a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3h-2" />
+                  </svg>
+                  <span class="flex-1 ms-3 whitespace-nowrap">Sign In</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+  <main>
+
+    <section class="w-full py-6 px-4">
+      <div data-aos="fade-up"
+     data-aos-duration="3000"
+        class="relative overflow-hidden rounded-3xl bg-cover bg-center min-h-[320px] md:min-h-[420px] flex items-center"
+        style="background-image: url('https://images.unsplash.com/photo-1487754180451-c456f719a1fc?q=80&w=1600&auto=format&fit=crop');">
+
+
+        <div class="absolute inset-0 bg-black/50" data-aos="fade-up"
+     data-aos-duration="3000"></div>
+
+
+        <div class="relative z-10 w-full flex flex-col md:flex-row items-center justify-between px-6 md:px-14 gap-8" data-aos="fade-up"
+     data-aos-duration="3000">
+
+
+          <div class="max-w-xl text-white text-center md:text-left">
+            <h1 class="text-3xl md:text-5xl font-bold leading-tight">
+              Оригинальные автомасла
+              <span class="bg-orange-500 px-3 py-1 rounded-xl text-white">
+                15%
+              </span>
+            </h1>
+
+            <p class="mt-4 text-sm md:text-lg text-gray-200">
+              Акция действует до 30 июня 2025 года
+            </p>
+
+            <button
+              class="mt-6 bg-orange-500 hover:bg-orange-600 transition px-6 py-3 rounded-xl text-white font-semibold">
+              Подробнее
+            </button>
+          </div>
+
+          <div class="relative flex justify-center items-center">
+            <img src="./images/maslo.png" alt="oil"
+              class="w-[220px] md:w-[900px] object-contain" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="bg-[#FAFAFD]">
+      <div data-aos="fade-up"
+     data-aos-duration="3000"
+        class="container max-w-[1200px] mx-auto py-[20px] cards flex gap-[50px] grid grid-cols-3  grid grid-cols-2 max-[780px]:grid-cols-2 grid grid-cols-1 max-[600px]:grid-cols-1">
+
+        <div class="card bg-[white] p-[10px] rounded-[20px] rounded-[grey] text-[black] text-[25px] flex ">
+          <span class="flex items-center"> <img src="./images/orginalni zapchast.png" alt="">
+            <h1>Оригинальные запчасти</h1>
+          </span>
+          <br>
+          <!-- <p class="text-[15px] text-[grey]">730 товаров</p>    -->
+        </div>
+        <div
+          class="card card bg-[white] p-[10px] py-[10px] rounded-[10px] rounded-[grey] text-[black] text-[25px] flex ">
+          <span class="flex items-center"> <img src="./images/neor.png" alt="">Неоригинальные запчасти
+        </div>
+        <div
+          class="card card card bg-[white] p-[10px] py-[10px] rounded-[10px] rounded-[grey] text-[black] text-[25px] flex ">
+          <img src="./images/Gaz-Vaz.png" alt=""> Запчасти ВАЗ, ГАЗ, КАМАЗ
+        </div>
+        <div
+          class="card card card bg-[white] p-[10px] py-[10px] rounded-[10px] rounded-[grey] text-[black] text-[25px] flex ">
+          <img src="./images/kuzov.png" alt="">Кузовные запчасти
+        </div>
+        <div
+          class="cardcard card bg-[white] p-[10px] py-[10px] rounded-[10px] rounded-[grey] text-[purple] text-[25px] flex ">
+          <img src="./images/Zapchasr-dlye-to.png" alt="">Запчасти для ТО
+        </div>
+
+        <div
+          class="card card card card bg-[white] p-[10px] py-[10px] rounded-[10px] rounded-[grey] text-[black] text-[25px] flex items-center"><img src="./images/avtosyolka.png" alt="">
+          Автостёкла</div>
+
+        <div
+          class="card card card card bg-[white] p-[10px] py-[10px] rounded-[10px] rounded-[grey] text-[black] text-[25px] flex ">
+          <img src="./images/avto-masla.png" alt=""> Автомасла
+        </div>
+
+        <div
+          class="card card card bg-[white] p-[10px] py-[10px] rounded-[10px] rounded-[grey] text-[black] text-[25px] flex ">
+          <img src="./images/avto-masla.png" alt=""> Автохимия
+        </div>
+
+        <div
+          class="card card card bg-[white] p-[10px] py-[10px] rounded-[10px] rounded-[grey] text-[black] text-[25px] flex ">
+          <img src="./images/Diska.png" alt=""> Диски
+        </div>
+        <div
+          class="card card card card bg-[white] p-[10px] py-[10px] rounded-[10px] rounded-[grey] text-[black] text-[25px] flex ">
+          <img src="./images/Akumlyator.png" alt="">
+          Аккумуляторы
+        </div>
+        <div
+          class="card card card card bg-[white] p-[10px] py-[10px] rounded-[10px] rounded-[grey] text-[black] text-[25px] flex ">
+          <img src="./images/Avto-lampa.png" alt=""> Автолампы
+        </div>
+        <div
+          class="card card card card bg-[white] p-[10px] py-[10px] rounded-[10px] rounded-[grey] text-[black] text-[25px] flex ">
+          Поставщикам</div>
+
+
+      </div>
+    </section>
+
+
+    <section class="w-full px-4 md:px-8 py-10 bg-[#f8fafc]">
+
+
+      <div class="flex items-center justify-between mb-8" data-aos="fade-up"
+     data-aos-duration="3000" >
+        <h2 class="text-3xl md:text-4xl font-bold text-[#111827]">
+          Автомасла
+        </h2>
+
+        <button class="hidden md:flex items-center gap-2 text-[#2155ff] font-semibold">
+          Все автомасла →
+        </button>
+      </div>
+
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-[30px]" data-aos="fade-up"
+     data-aos-duration="3000">
+
+
+        <div
+          class="relative overflow-hidden rounded-[28px] bg-[#2155ff] min-h-[350px] p-7 flex flex-col justify-between" data-aos="fade-up"
+     data-aos-duration="3000">
+
+          <div class="absolute w-[280px] h-[280px] rounded-full bg-orange-400/30 -bottom-24 -right-20" ></div>
+
+
+          <div class="relative z-10 h-[10px]" >
+            <h2 class="text-white text-[25px] font-extrabold leading-tight" >
+              Автомасла №1 <br />
+              от официальных <br />
+              дилеров
+            </h2>
+          </div>
+
+
+          <div class="relative z-10 flex justify-center">
+            <img src="./images/genesis.png" alt="" class="w-[150px] object-contain" />
+          </div>
+        </div>
+
+        <div class="border rounded-xl p-4 shadow-sm hover:shadow-lg transition bg-white h-[400px]" data-aos="fade-up"
+     data-aos-duration="3000">
+          <img src="./images/image 79.png" alt="product" class="w-full h-44 object-contain mb-4">
+
+          <div class="flex items-center gap-1 text-yellow-500 text-sm mb-2">
+            ⭐️⭐️⭐️⭐️⭐️
+            <span class="text-gray-500">(4.9)</span>
+          </div>
+
+          <h3 class="text-sm font-medium text-gray-700 line-clamp-2">
+            Авто шина 205/55 R16
+          </h3>
+
+          <div class="flex items-center justify-between mt-4">
+            <p class="text-2xl font-bold">2 334 ₽</p>
+
+            <button
+              class="border border-blue-500 text-blue-500 p-2 rounded-lg hover:bg-blue-500 hover:text-white transition">
+              <img src="./images/savat.png" alt="">
+            </button>
+          </div>
+        </div>
+
+
+        <div class="border rounded-xl p-4 shadow-sm hover:shadow-lg transition bg-white h-[400px]">
+          <img src="./images/img.png" alt="product" class="w-full h-44 object-contain mb-4">
+
+          <div class="flex items-center gap-1 text-yellow-500 text-sm mb-2">
+            ⭐️⭐️⭐️⭐️⭐️
+            <span class="text-gray-500">(4.9)</span>
+          </div>
+
+          <h3 class="text-sm font-medium text-gray-700 line-clamp-2">
+            Mobil SUPER 3000 X1 5W-40
+          </h3>
+
+          <div class="flex items-center justify-between mt-4">
+            <p class="text-2xl font-bold">2 334 ₽</p>
+
+            <button
+              class="border border-blue-500 text-blue-500 p-2 rounded-lg hover:bg-blue-500 hover:text-white transition">
+              <img src="./images/savat.png" alt="">
+            </button>
+          </div>
+        </div>
+
+        <div class="border rounded-xl p-4 shadow-sm hover:shadow-lg transition bg-white h-[400px]">
+          <img src="./images/shina.png" alt="product" class="w-full h-44 object-contain mb-4">
+
+          <div class="flex items-center gap-1 text-yellow-500 text-sm mb-2">
+            ⭐️⭐️⭐️⭐️⭐️
+            <span class="text-gray-500">(4.9)</span>
+          </div>
+
+          <h3 class="text-sm font-medium text-gray-700 line-clamp-2">
+            Тормозной диск комплект
+          </h3>
+
+          <div class="flex items-center justify-between mt-4">
+            <p class="text-2xl font-bold">2 334 ₽</p>
+
+            <button
+              class="border border-blue-500 text-blue-500 p-2 rounded-lg hover:bg-blue-500 hover:text-white transition">
+              <img src="./images/savat.png" alt="">
+            </button>
+          </div>
+        </div>
+
+
+
+      </div>
+    </section>
+
+
+    <section class="w-full px-4 py-10">
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-[30px]" data-aos="fade-up"
+     data-aos-duration="3000">
+
+
+        <div class="relative overflow-hidden rounded-[24px] min-h-[260px] p-7 flex items-center bg-cover bg-center"
+          style="background-image: url('https://pngimg.com/d/motor_oil_PNG70.png'); background-size: contain; background-repeat: no-repeat; background-position: right bottom;">
+          <div class="absolute inset-0 bg-[#eef5fb]/95"></div>
+
+          <div class="relative z-10">
+            <h2 class="text-3xl font-bold text-black leading-tight">
+              Моторные масла <br />
+              Genesis
+            </h2>
+
+            <button class="mt-6 bg-blue-600 hover:bg-blue-700 transition px-6 py-3 rounded-xl text-white font-medium">
+              Перейти →
+            </button>
+          </div>
+        </div>
+
+
+        <div class="relative overflow-hidden rounded-[24px] min-h-[260px] p-7 flex items-center bg-cover bg-center"
+          style="background-image: url('https://pngimg.com/d/wheel_PNG233051.png'); background-size: contain; background-repeat: no-repeat; background-position: right bottom;">
+          <div class="absolute inset-0 bg-[#eef5fb]/95"></div>
+
+          <div class="relative z-10">
+            <h2 class="text-3xl font-bold text-black leading-tight">
+              Шины зимние <br />
+              дешевле
+            </h2>
+
+            <button class="mt-6 bg-blue-600 hover:bg-blue-700 transition px-6 py-3 rounded-xl text-white font-medium">
+              Выбрать →
+            </button>
+          </div>
+        </div>
+
+
+        <div class="relative overflow-hidden rounded-[24px] min-h-[260px] p-7 flex items-center bg-cover bg-center" data-aos="fade-up"
+     data-aos-duration="3000"
+          style="background-image: url('https://pngimg.com/d/brake_disc_PNG73.png'); background-size: contain; background-repeat: no-repeat; background-position: right bottom;">
+          <div class="absolute inset-0 bg-[#eef5fb]/95"></div>
+
+          <div class="relative z-10">
+            <h2 class="text-3xl font-bold text-black leading-tight">
+              Запчасти для <br />
+              ТО
+            </h2>
+
+            <button class="mt-6 bg-blue-600 hover:bg-blue-700 transition px-6 py-3 rounded-xl text-white font-medium">
+              Смотреть →
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="" class="mt-[50px] container max-w-[1200px] mx-auto py-[20px] bg-[#FAFAFD]" data-aos="fade-up"
+     data-aos-duration="3000">
+
+      <h1 class="text-[40px]">Рекомендуем</h1>
+      <div class="container mx-auto px-4 py-8" data-aos="fade-up"
+     data-aos-duration="3000">
+
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+          <!-- Card 1 -->
+          <div class="border rounded-xl p-4 shadow-sm hover:shadow-lg transition bg-white">
+            <img src="./images/genesis.png" alt="product" class="w-full h-44 w-[250px] object-contain mb-4">
+
+            <div class="flex items-center gap-1 text-yellow-500 text-sm mb-2">
+              ⭐️⭐️⭐️⭐️⭐️
+              <span class="text-gray-500">(4.9)</span>
+            </div>
+
+            <h3 class="text-sm font-medium text-gray-700 line-clamp-2">
+              Масл SUPER 3000 X1 5W-40 1л
+            </h3>
+
+            <div class="flex items-center justify-between mt-4">
+              <p class="text-2xl font-bold">2 334 ₽</p>
+
+              <button
+                class="border border-blue-500 text-blue-500 p-2 rounded-lg hover:bg-blue-500 hover:text-white transition">
+                <img src="./images/savat.png" alt="">
+              </button>
+            </div>
+          </div>
+
+
+          <div class="border rounded-xl p-4 shadow-sm hover:shadow-lg transition bg-white" data-aos="fade-up"
+     data-aos-duration="3000">
+            <img src="./images/image 79.png" alt="product" class="w-full h-44 object-contain mb-4">
+
+            <div class="flex items-center gap-1 text-yellow-500 text-sm mb-2">
+              ⭐️⭐️⭐️⭐️⭐️
+              <span class="text-gray-500">(4.9)</span>
+            </div>
+
+            <h3 class="text-sm font-medium text-gray-700 line-clamp-2">
+              Авто шина 205/55 R16
+            </h3>
+
+            <div class="flex items-center justify-between mt-4">
+              <p class="text-2xl font-bold">2 334 ₽</p>
+
+              <button
+                class="border border-blue-500 text-blue-500 p-2 rounded-lg hover:bg-blue-500 hover:text-white transition">
+                <img src="./images/savat.png" alt="">
+              </button>
+            </div>
+          </div>
+
+
+          <div class="border rounded-xl p-4 shadow-sm hover:shadow-lg transition bg-white" data-aos="fade-up"
+     data-aos-duration="3000">
+            <img src="./images/img.png" alt="product" class="w-full h-44 object-contain mb-4">
+
+            <div class="flex items-center gap-1 text-yellow-500 text-sm mb-2">
+              ⭐️⭐️⭐️⭐️⭐️
+              <span class="text-gray-500">(4.9)</span>
+            </div>
+
+            <h3 class="text-sm font-medium text-gray-700 line-clamp-2">
+              Mobil SUPER 3000 X1 5W-40
+            </h3>
+
+            <div class="flex items-center justify-between mt-4">
+              <p class="text-2xl font-bold">2 334 ₽</p>
+
+              <button
+                class="border border-blue-500 text-blue-500 p-2 rounded-lg hover:bg-blue-500 hover:text-white transition">
+                <img src="./images/savat.png" alt="">
+              </button>
+            </div>
+          </div>
+
+
+          <div class="border rounded-xl p-4 shadow-sm hover:shadow-lg transition bg-white" >
+            <img src="./images/shina.png" alt="product" class="w-full h-44 object-contain mb-4">
+
+            <div class="flex items-center gap-1 text-yellow-500 text-sm mb-2">
+              ⭐️⭐️⭐️⭐️⭐️
+              <span class="text-gray-500">(4.9)</span>
+            </div>
+
+            <h3 class="text-sm font-medium text-gray-700 line-clamp-2">
+              Тормозной диск комплект
+            </h3>
+
+            <div class="flex items-center justify-between mt-4">
+              <p class="text-2xl font-bold">2 334 ₽</p>
+
+              <button
+                class="border border-blue-500 text-blue-500 p-2 rounded-lg hover:bg-blue-500 hover:text-white transition">
+                <img src="./images/savat.png" alt="">
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <section>
+      <div class="max-w-[1200px] mx-auto py-[20px] data-aos="fade-up"
+     data-aos-duration="3000" >
+
+
+        <div class="container mx-auto px-4 py-8" data-aos="fade-up"
+     data-aos-duration="3000">
+          <h2 class="text-2xl font-bold mb-6">Часто продаваемые</h2>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+
+           <div class="border rounded-xl p-4 shadow-sm hover:shadow-lg transition bg-white">
+              <img src="./images/img.png" alt="product" class="w-full h-44 object-contain mb-4">
+
+              <div class="flex items-center gap-1 text-yellow-500 text-sm mb-2">
+                ⭐️⭐️⭐️⭐️⭐️
+                <span class="text-gray-500">(4.9)</span>
+              </div>
+
+              <h3 class="text-sm font-medium text-gray-700 line-clamp-2">
+                Авто шина 205/55 R16
+              </h3>
+
+              <div class="flex items-center justify-between mt-4">
+                <p class="text-2xl font-bold">2 334 ₽</p>
+
+                <button
+                  class="border border-blue-500 text-blue-500 p-2 rounded-lg hover:bg-blue-500 hover:text-white transition">
+                 <img src="./images/savat.png" alt="">
+                </button>
+              </div>
+            </div>
+
+
+            <div class="border rounded-xl p-4 shadow-sm hover:shadow-lg transition bg-white">
+              <img src="./images/shina.png" alt="product" class="w-full h-44 object-contain mb-4">
+
+              <div class="flex items-center gap-1 text-yellow-500 text-sm mb-2">
+                ⭐️⭐️⭐️⭐️⭐️
+                <span class="text-gray-500">(4.9)</span>
+              </div>
+
+              <h3 class="text-sm font-medium text-gray-700 line-clamp-2">
+                Авто шина 205/55 R16
+              </h3>
+
+              <div class="flex items-center justify-between mt-4">
+                <p class="text-2xl font-bold">2 334 ₽</p>
+
+                <button
+                  class="border border-blue-500 text-blue-500 p-2 rounded-lg hover:bg-blue-500 hover:text-white transition">
+                 <img src="./images/savat.png" alt="">
+                </button>
+              </div>
+            </div>
+
+
+            <div class="border rounded-xl p-4 shadow-sm hover:shadow-lg transition bg-white">
+              <img src="./images/genesis.png" alt="product" class="w-full h-44 object-contain mb-4">
+
+              <div class="flex items-center gap-1 text-yellow-500 text-sm mb-2">
+                ⭐️⭐️⭐️⭐️⭐️
+                <span class="text-gray-500">(4.9)</span>
+              </div>
+
+              <h3 class="text-sm font-medium text-gray-700 line-clamp-2">
+                Mobil SUPER 3000 X1 5W-40
+              </h3>
+
+              <div class="flex items-center justify-between mt-4">
+                <p class="text-2xl font-bold">2 334 ₽</p>
+
+                <button
+                  class="border border-blue-500 text-blue-500 p-2 rounded-lg hover:bg-blue-500 hover:text-white transition">
+                  <img src="./images/savat.png" alt="">
+                </button>
+              </div>
+            </div>
+
+
+            <div class="border rounded-xl p-4 shadow-sm hover:shadow-lg transition bg-white">
+              <img src="./images/image 79.png" alt="product" class="w-full h-44 object-contain mb-4">
+
+              <div class="flex items-center gap-1 text-yellow-500 text-sm mb-2">
+                ⭐️⭐️⭐️⭐️⭐️
+                <span class="text-gray-500">(4.9)</span>
+              </div>
+
+              <h3 class="text-sm font-medium text-gray-700 line-clamp-2">
+                Тормозной диск комплект
+              </h3>
+
+              <div class="flex items-center justify-between mt-4">
+                <p class="text-2xl font-bold">2 334 ₽</p>
+
+                <button
+                  class="border border-blue-500 text-blue-500 p-2 rounded-lg hover:bg-blue-500 hover:text-white transition">
+                  <img src="./images/savat.png" alt="">
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="bg-[#0F172A] text-white mt-10">
+    <div class="container mx-auto px-6 py-10" data-aos="fade-up"
+     data-aos-duration="3000">
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8">
+
+        <!-- Menu -->
+        <div>
+          <h3 class="font-bold text-lg mb-4">Меню компании</h3>
+
+          <ul class="space-y-2 text-gray-300 text-sm">
+            <li><a href="#" class="hover:text-white">Что такое Cross</a></li>
+            <li><a href="#" class="hover:text-white">Реквизиты и информация</a></li>
+            <li><a href="#" class="hover:text-white">Новости</a></li>
+            <li><a href="#" class="hover:text-white">Вакансии</a></li>
+            <li><a href="#" class="hover:text-white">Производство</a></li>
+            <li><a href="#" class="hover:text-white">Контакты</a></li>
+          </ul>
+        </div>
+
+        <!-- Catalog -->
+        <div>
+          <h3 class="font-bold text-lg mb-4">Каталоги</h3>
+
+          <ul class="space-y-2 text-gray-300 text-sm">
+            <li><a href="#" class="hover:text-white">Оригинальные запчасти</a></li>
+            <li><a href="#" class="hover:text-white">Неоригинальные запчасти</a></li>
+            <li><a href="#" class="hover:text-white">Запчасти для ТО</a></li>
+            <li><a href="#" class="hover:text-white">Автомасла</a></li>
+            <li><a href="#" class="hover:text-white">Аккумуляторы</a></li>
+          </ul>
+        </div>
+
+        <!-- Help -->
+        <div>
+          <h3 class="font-bold text-lg mb-4">Помощь</h3>
+
+          <ul class="space-y-2 text-gray-300 text-sm">
+            <li><a href="#" class="hover:text-white">Часто задаваемые вопросы</a></li>
+            <li><a href="#" class="hover:text-white">Информация Cross</a></li>
+            <li><a href="#" class="hover:text-white">Оплата заказа</a></li>
+            <li><a href="#" class="hover:text-white">Доставка товара</a></li>
+            <li><a href="#" class="hover:text-white">Возврат товара</a></li>
+          </ul>
+        </div>
+
+        <!-- Products -->
+        <div>
+          <h3 class="font-bold text-lg mb-4">Товары и бренды</h3>
+
+          <ul class="space-y-2 text-gray-300 text-sm">
+            <li><a href="#" class="hover:text-white">Список брендов</a></li>
+            <li><a href="#" class="hover:text-white">Популярные товары</a></li>
+            <li><a href="#" class="hover:text-white">Новинки на складе</a></li>
+          </ul>
+        </div>
+
+        <!-- Support -->
+        <div class="flex flex-col gap-4">
+
+          <button
+            class="bg-[#1E293B] border border-gray-600 rounded-xl px-4 py-3 text-left hover:bg-[#334155] transition">
+            <p class="font-semibold">💬 Консультация Online</p>
+            <span class="text-sm text-gray-300">
+              Задайте вопрос
+            </span>
+          </button>
+
+          <div class="flex items-center gap-2 text-green-400 text-sm">
+            <span class="w-2 h-2 bg-green-400 rounded-full"></span>
+            <p>Сервис работает в обычном режиме</p>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Bottom -->
+      <div class="border-t border-gray-700 mt-10 pt-5 text-center text-sm text-gray-400">
+        © 2026 Cross Auto Parts. All rights reserved.
+      </div>
+
+    </div>
+  </footer>
+
+
+
+
+
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <script>
+  AOS.init();
+</script>
+</body>
+
+</html>
